@@ -1,0 +1,17 @@
+{
+  "name": "ng-pond-life-frog-ninja",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.7",
+    "jsdom": "^20.0.3",
+    "phaser": "^3.90.0"
+  }
+}

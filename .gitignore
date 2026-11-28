@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# OS artifacts
+.DS_Store
+
+# Local env
+.env
+.env.*

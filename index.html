@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Pond Life - Frog Ninja</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game"></div>
+
+    <!-- Vendored Phaser (self-contained, works offline / in WebView) -->
+    <script src="js/vendor/phaser.min.js"></script>
+
+    <!-- Game modules: classes must be defined BEFORE main.js builds the config -->
+    <script src="js/scenes/PreloadScene.js"></script>
+    <script src="js/scenes/PondScene.js"></script>
+    <script src="js/objects/Water.js"></script>
+    <script src="js/objects/Tongue.js"></script>
+    <script src="js/objects/Frog.js"></script>
+    <script src="js/objects/Bug.js"></script>
+    <script src="js/objects/PotionMeter.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

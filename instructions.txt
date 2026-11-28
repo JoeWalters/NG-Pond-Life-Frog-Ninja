@@ -1,0 +1,49 @@
+Core Concept: A quick-reflex action game where a frog sits on a lily pad in the middle of a lively pond, defending its ecosystem from pesky insects.
+
+Why it's Graphical & Impressive: Features gorgeous water caustics, dynamic visual ripples using Phaser displacement pipelines, floating lily pads, and stretchy tongue mesh animations.
+
+Multifaceted Engagement Loop:
+
+    Reflex Phase: Tap flies, mosquitoes, and golden beetles. The frog’s tongue shoots directly to the tapped point with target-hit feedback.
+
+    Ecosystem Phase: Catching specific bug types brews "pond potions" that transform the pond environment (e.g., turning water into glowing bioluminescent night mode or freezing the pond into ice for seasonal events).
+
+iPad Touch Control: High-accuracy direct tap targeting.
+
+Prompt 1: For Coding & Architecture (LLMs / AI Coding Assistants)
+
+    Role & Task: Act as a Senior Phaser 3 Game Developer and Game Architect. Provide a complete, production-ready technical architecture, code structure, and asset manifest for a touch-first HTML5 game built for iPad (Safari/WebView, 4:3 aspect ratio, 60 FPS target) using Phaser 3 and Matter.js or Arcade Physics.
+
+    Game Concept: Pond Life - Frog Ninja
+
+        Target Audience: Kids aged 5–6 (requires simple direct taps, large hitboxes, visual/audio feedback, zero text dependence).
+
+        Visual Style: Vibrant 2D vector art, dynamic water caustics, floating lily pads, visual ripples on tap, glowing particles, and a fluid mesh/rope effect for the frog’s tongue.
+
+    Gameplay Specs to Implement:
+
+        Scene 1: Reflex Phase (Pond Scene)
+
+            A main Frog sprite centered on a lily pad.
+
+            Dynamic bug spawner emitting Insects (Flies, Mosquitoes, Golden Beetles) with varied flight paths (sine wave float, erratic zip, slow drift).
+
+            Direct-Tap Control: Tapping anywhere shoots the frog's tongue directly to the target point, consuming the insect on collision with punchy scale-tween animation and particle bursts.
+
+            Score counter using visual star/bug meters instead of plain text numbers.
+
+        Scene 2: Ecosystem / Potion Phase
+
+            Catching specific bug combinations fills a "Pond Potion" meter.
+
+            When full, trigger an environment transition (e.g., Night Mode with bioluminescent water shaders/particles, or Ice Mode with slippery lily pads).
+
+    Output Requirements:
+
+        Provide the full Phaser 3 Configuration object (scale manager, physics, render pipeline).
+
+        Provide modular JavaScript/TypeScript code for PreloadScene, MainPondScene, and custom Game Objects (Frog, BugManager, TongueMesh).
+
+        Include explicit touch-handling logic (pointerdown with multi-touch support and target padding).
+
+        Suggest specific Phaser performance optimizations for iOS Safari (texture packing, particle limits, WebGL pipeline settings).
